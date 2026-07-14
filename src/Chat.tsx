@@ -96,27 +96,25 @@ function ExperienceAnswer() {
   return (
     <div className="space-y-3">
       <p>
-        Five years of building for the web — from a small agency in Bologna to enterprise products
-        in Berlin. The story so far:
+        He has 5 years of experience: first at a small agency in Bologna, since 2022 at XU Group
+        in Berlin.
       </p>
       <Card accent>
         <CardHead title="Full-Stack Engineer · XU Group GmbH — Berlin" when="Oct 2022 – now" />
         <div className="mt-2 space-y-2.5 text-sm leading-relaxed text-muted">
           <p>
-            He joined to help build a B2B e-learning platform and ended up carrying it from first
-            commit to production, where it runs today — Angular + TypeScript in an Nx monorepo, a
-            NestJS + MongoDB back end serving REST &amp; GraphQL APIs, CI/CD on Azure DevOps.
-            Along the way he shipped for enterprise clients like{' '}
-            <strong className="text-cream">SAP and Microsoft</strong>, and became the person who
-            onboards and mentors new developers on the team.
+            He built a B2B e-learning platform from the first commit to production, and it&apos;s
+            still running today: Angular + TypeScript in an Nx monorepo, NestJS + MongoDB, REST
+            and GraphQL APIs, CI/CD on Azure DevOps. He also worked on projects for{' '}
+            <strong className="text-cream">SAP and Microsoft</strong>, and takes care of
+            onboarding and mentoring new developers.
           </p>
           <p>
-            These days he&apos;s on the ground floor of something new: an{' '}
-            <strong className="text-teal">AI learning platform</strong> where assistants powered
-            by Anthropic&apos;s Claude do the heavy lifting. He works across the whole stack — a
-            React + TypeScript SPA (Vite, TanStack Router, Tailwind), a typed GraphQL seam to a
-            NestJS + PostgreSQL back end, and the Bun + Turborepo monorepo that holds it all
-            together.
+            Right now he&apos;s building a new{' '}
+            <strong className="text-teal">AI learning platform</strong>: a React + TypeScript SPA
+            (Vite, TanStack Router, Tailwind), a NestJS + PostgreSQL back end with a typed GraphQL
+            API, and AI assistants built on Anthropic&apos;s Claude, all in a Bun + Turborepo
+            monorepo.
           </p>
         </div>
       </Card>
@@ -126,10 +124,8 @@ function ExperienceAnswer() {
           when="Oct 2021 – Aug 2022"
         />
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          Where it started: a small agency building software hospitals actually depend on. Small
-          team, many hats — one week a React front end, the next a PHP or Java back end on
-          PostgreSQL. The kind of place where you learn to own a problem end-to-end, because
-          there&apos;s no one else to hand it to.
+          His first job: a small agency that builds hospital software. The team was small, so he
+          did a bit of everything. React front ends, PHP and Java back ends, PostgreSQL.
         </p>
       </Card>
     </div>
@@ -149,8 +145,7 @@ function SkillsAnswer() {
   return (
     <div className="space-y-3">
       <p>
-        Five years in, the toolbox looks like this — React and TypeScript are home, NestJS is the
-        default back end, and the AI row is where he spends most of his time lately:
+        Here&apos;s what he works with. React and TypeScript every day, NestJS on the back end:
       </p>
       {SKILL_GROUPS.map((group) => (
         <div key={group.label}>
@@ -174,10 +169,9 @@ function ProjectsAnswer() {
       <Card>
         <CardHead title="B.Sc. thesis — React Native e-commerce app" when="2022" />
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          His engineering thesis, and the first thing he designed, built and shipped completely
-          alone: an Expo-based marketplace for second-hand products where you swipe full-screen
-          between listings instead of scrolling a grid — think dating-app mechanics, applied to
-          used stuff.
+          His engineering thesis: an Expo-based marketplace app for second-hand products, where
+          you swipe full-screen between listings instead of scrolling a grid. Designed, built and
+          shipped on his own.
         </p>
         <div className="mt-3 flex flex-wrap gap-1.5">
           <Tag>React Native</Tag>
@@ -188,8 +182,8 @@ function ProjectsAnswer() {
       <Card>
         <CardHead title="This website" when="2026" />
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          A portfolio that answers questions about its owner — he builds AI assistants at work, so
-          the CV became one. Scripted responses, no API keys were harmed.
+          This page. The answers are scripted in React, there&apos;s no model behind it. The code
+          is on his GitHub.
         </p>
         <div className="mt-3 flex flex-wrap gap-1.5">
           <Tag>React</Tag>
@@ -269,7 +263,7 @@ function EducationAnswer() {
 function VolunteeringAnswer() {
   return (
     <div className="space-y-3">
-      <p>Before shipping code, he was organizing people:</p>
+      <p>Before software he spent a few years volunteering in Bologna:</p>
       <Card>
         <CardHead title="AGESCI — Italian scout organization, Bologna" when="2016 – 2020" />
         <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -290,10 +284,7 @@ function VolunteeringAnswer() {
 function ContactAnswer() {
   return (
     <div className="space-y-3">
-      <p>
-        He&apos;s based in Berlin, has five years of full-stack experience, and is open to
-        full-stack roles. Fastest way in:
-      </p>
+      <p>He&apos;s in Berlin and open to full-stack roles. The best way is email:</p>
       <div className="flex flex-wrap gap-2">
         <a
           href={LINKS.email}
@@ -325,7 +316,7 @@ function ContactAnswer() {
 function EverythingAnswer() {
   return (
     <div className="space-y-6">
-      <p>The whole CV, coming right up:</p>
+      <p>Here&apos;s everything:</p>
       <ExperienceAnswer />
       <ProjectsAnswer />
       <SkillsAnswer />
@@ -353,29 +344,26 @@ function renderAnswer(topic: Topic): ReactNode {
     case 'everything':
       return <EverythingAnswer />
     case 'greeting':
-      return <p>Ciao! 👋 What would you like to know? The chips below are a good start.</p>
+      return <p>Ciao! 👋 What do you want to know? The suggestions below are a good start.</p>
     case 'meta':
       return (
         <p>
-          Nope — I&apos;m a few hundred lines of scripted React, not a real model. Tommaso builds
-          the real kind at his day job, with Anthropic&apos;s Claude. Ask me about his{' '}
-          <em>experience</em> if you want the details.
+          No, I&apos;m just scripted React. Tommaso builds real ones at work, with
+          Anthropic&apos;s Claude. Ask about his <em>experience</em> if you&apos;re curious.
         </p>
       )
     case 'smalltalk':
       return (
         <p>
-          Off-topic but important: he&apos;s from Bologna, so yes, he has strong opinions about
-          tortellini. Happy to continue this over a coffee in Berlin — <em>contact</em> has the
-          details.
+          He&apos;s from Bologna, so food is a serious topic. If you&apos;d rather talk over a
+          coffee in Berlin, <em>contact</em> has his email.
         </p>
       )
     default:
       return (
         <p>
-          I&apos;m scripted, not sentient, and I only know Tommaso&apos;s CV — try one of the
-          suggestions below, or ask about his experience, skills, projects, education,
-          volunteering, or how to reach him.
+          Sorry, I only know Tommaso&apos;s CV. Try one of the suggestions below, or ask about
+          his experience, skills, projects, education, volunteering or contact.
         </p>
       )
   }
@@ -431,9 +419,8 @@ export function Chat() {
       role: 'assistant',
       node: (
         <p>
-          Ciao! 👋 I&apos;m Tommaso&apos;s portfolio. He builds AI assistants for a living, so it
-          only felt right that his CV became one — five years of full-stack work, condensed into
-          a chat. Ask me anything about him, or just hit a suggestion below.
+          Ciao! 👋 I&apos;m Tommaso&apos;s portfolio. He builds AI assistants at work, so his CV
+          became one. Ask me anything about him, or use the suggestions below.
         </p>
       ),
     },

@@ -72,9 +72,9 @@ function Sidebar() {
           Tommaso Ferrari<span className="text-amber">.</span>
         </h1>
         <p className="mt-4 max-w-sm leading-relaxed text-muted">
-          Five years of shipping products end-to-end for enterprise clients like SAP and
-          Microsoft — React/TypeScript front ends, NestJS back ends, and lately AI assistants
-          powered by Anthropic&apos;s Claude.
+          Full-stack developer with 5 years of experience. React/TypeScript front ends, NestJS
+          back ends, and lately AI assistants built on Anthropic&apos;s Claude. Has shipped for
+          clients like SAP and Microsoft.
         </p>
         <div className="mt-5 flex flex-wrap justify-center gap-2 lg:justify-start">
           <a
@@ -117,7 +117,7 @@ export default function App() {
         <section className="w-full min-w-0 flex-1">
           <Chat />
           <p className="mt-3 text-center font-mono text-xs text-muted/70">
-            responses are scripted React — no tokens were spent on you ·{' '}
+            the answers are scripted in React, there&apos;s no real AI behind this ·{' '}
             <a
               href={LINKS.github}
               target="_blank"
