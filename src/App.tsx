@@ -72,8 +72,8 @@ function Sidebar() {
           Tommaso Ferrari<span className="text-amber">.</span>
         </h1>
         <p className="mt-4 max-w-sm leading-relaxed text-muted">
-          Full-stack developer in Berlin, 5 years of experience, currently building AI
-          assistants. No relation to the cars, sadly.
+          Full-stack developer in Berlin, 5 years of experience, currently working at XU Group GmbH in Berlin. <br/>
+          No relation to the cars, sadly.
         </p>
         <div className="mt-5 flex flex-wrap justify-center gap-2 lg:justify-start">
           <a

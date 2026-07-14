@@ -9,6 +9,7 @@ export const LINKS = {
 
 type Topic =
   | 'experience'
+  | 'person'
   | 'skills'
   | 'projects'
   | 'education'
@@ -22,6 +23,7 @@ type Topic =
 
 const CHIPS: { topic: Topic; label: string }[] = [
   { topic: 'experience', label: 'experience' },
+  { topic: 'person', label: 'about him' },
   { topic: 'skills', label: 'skills' },
   { topic: 'projects', label: 'projects' },
   { topic: 'education', label: 'education & languages' },
@@ -34,6 +36,12 @@ function matchTopic(q: string): Topic {
   const s = q.toLowerCase()
   if (/\b(contact|email|mail|hire|hiring|reach|phone|linkedin|github|cta)\b/.test(s))
     return 'contact'
+  if (
+    /\b(person|personality|team|teamwork|teammate|friendly|colleague|colleagues|culture|character|like as|himself)\b/.test(
+      s,
+    )
+  )
+    return 'person'
   if (/\b(experience|work|job|jobs|career|xu|role|company|companies)\b/.test(s))
     return 'experience'
   if (/\b(project|projects|thesis|app|website|site|portfolio)\b/.test(s)) return 'projects'
@@ -113,7 +121,7 @@ function ExperienceAnswer() {
             Right now he&apos;s building a new{' '}
             <strong className="text-teal">AI learning platform</strong>: a React + TypeScript SPA
             (Vite, TanStack Router, Tailwind), a NestJS + PostgreSQL back end with a typed GraphQL
-            API, and AI assistants built on Anthropic&apos;s Claude, all in a Bun + Turborepo
+            API, and AI assistants, all in a Bun + Turborepo
             monorepo.
           </p>
         </div>
@@ -128,6 +136,21 @@ function ExperienceAnswer() {
           did a bit of everything. React front ends, PHP and Java back ends, PostgreSQL.
         </p>
       </Card>
+    </div>
+  )
+}
+
+function PersonAnswer() {
+  return (
+    <div className="space-y-2.5">
+      <p>
+        Colleagues would say he&apos;s friendly and easy to work with. He likes working in a
+        team: at XU he&apos;s the one who onboards and mentors the new developers, and before
+        software he spent years in the scouts leading groups of volunteers.
+      </p>
+      <p>
+        He also speaks four languages, which helps — most of his teams have been international.
+      </p>
     </div>
   )
 }
@@ -210,10 +233,6 @@ function EducationAnswer() {
         <Card>
           <CardHead title="B.Sc. Computer Engineering" when="2018 – 2022" />
           <p className="text-sm text-muted">University of Bologna, Italy</p>
-          <div className="mt-3 border-t border-line pt-3">
-            <CardHead title="Language high-school diploma" when="2012 – 2018" />
-            <p className="text-sm text-muted">Liceo Copernico, Bologna</p>
-          </div>
         </Card>
       </div>
       <div>
@@ -318,6 +337,7 @@ function EverythingAnswer() {
     <div className="space-y-6">
       <p>Here&apos;s everything:</p>
       <ExperienceAnswer />
+      <PersonAnswer />
       <ProjectsAnswer />
       <SkillsAnswer />
       <EducationAnswer />
@@ -331,6 +351,8 @@ function renderAnswer(topic: Topic): ReactNode {
   switch (topic) {
     case 'experience':
       return <ExperienceAnswer />
+    case 'person':
+      return <PersonAnswer />
     case 'skills':
       return <SkillsAnswer />
     case 'projects':
