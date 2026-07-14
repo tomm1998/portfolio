@@ -56,12 +56,14 @@ function Doodles() {
 function Sidebar() {
   return (
     <aside className="flex shrink-0 flex-col items-center gap-8 lg:w-[21rem] lg:items-start">
-      <div className="w-52 -rotate-3 bg-cream p-3 pb-11 shadow-2xl transition duration-300 hover:rotate-0 lg:w-60">
-        <img
-          src={portrait}
-          alt="Tommaso Ferrari in front of an orange slatted wall"
-          className="aspect-[5/6] w-full object-cover object-top"
-        />
+      <div className="w-52 -rotate-3 rounded-xl bg-cream p-3 pb-11 shadow-2xl transition duration-300 hover:rotate-0 lg:w-60">
+        <div className="overflow-hidden rounded-lg">
+          <img
+            src={portrait}
+            alt="Tommaso Ferrari in front of an orange slatted wall"
+            className="aspect-[5/6] w-full scale-125 object-cover object-top"
+          />
+        </div>
         <p className="mt-3 -mb-8 text-center font-mono text-xs text-ink/60">berlin · 13347</p>
       </div>
       <div className="text-center lg:text-left">
