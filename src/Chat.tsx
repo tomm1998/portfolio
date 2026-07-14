@@ -95,36 +95,42 @@ function CardHead({ title, when }: { title: string; when: string }) {
 function ExperienceAnswer() {
   return (
     <div className="space-y-3">
-      <p>Two full-stack roles so far — the current one is the interesting bit:</p>
+      <p>
+        Five years of building for the web — from a small agency in Bologna to enterprise products
+        in Berlin. The story so far:
+      </p>
       <Card accent>
         <CardHead title="Full-Stack Engineer · XU Group GmbH — Berlin" when="Oct 2022 – now" />
-        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-muted marker:text-amber">
-          <li>
-            Currently building a new <strong className="text-teal">AI learning platform</strong> —
-            React + TypeScript SPA (Vite, TanStack Router, Tailwind), NestJS + PostgreSQL with a
-            typed GraphQL API, and AI assistants powered by Anthropic&apos;s Claude, in a Bun +
-            Turborepo monorepo.
-          </li>
-          <li>
-            Developed a B2B e-learning platform from scratch, now live in production — Angular +
-            TypeScript in an Nx monorepo, NestJS + MongoDB, REST &amp; GraphQL APIs, CI/CD on
-            Azure DevOps.
-          </li>
-          <li>
-            Delivered for enterprise clients including SAP and Microsoft; onboards and mentors new
-            developers.
-          </li>
-        </ul>
+        <div className="mt-2 space-y-2.5 text-sm leading-relaxed text-muted">
+          <p>
+            He joined to help build a B2B e-learning platform and ended up carrying it from first
+            commit to production, where it runs today — Angular + TypeScript in an Nx monorepo, a
+            NestJS + MongoDB back end serving REST &amp; GraphQL APIs, CI/CD on Azure DevOps.
+            Along the way he shipped for enterprise clients like{' '}
+            <strong className="text-cream">SAP and Microsoft</strong>, and became the person who
+            onboards and mentors new developers on the team.
+          </p>
+          <p>
+            These days he&apos;s on the ground floor of something new: an{' '}
+            <strong className="text-teal">AI learning platform</strong> where assistants powered
+            by Anthropic&apos;s Claude do the heavy lifting. He works across the whole stack — a
+            React + TypeScript SPA (Vite, TanStack Router, Tailwind), a typed GraphQL seam to a
+            NestJS + PostgreSQL back end, and the Bun + Turborepo monorepo that holds it all
+            together.
+          </p>
+        </div>
       </Card>
       <Card>
         <CardHead
           title="Full-Stack Engineer · System Service srl — Bologna"
           when="Oct 2021 – Aug 2022"
         />
-        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-muted marker:text-amber">
-          <li>Built and maintained client projects in a small agency, mostly hospital software.</li>
-          <li>React, PHP, Java and PostgreSQL.</li>
-        </ul>
+        <p className="mt-2 text-sm leading-relaxed text-muted">
+          Where it started: a small agency building software hospitals actually depend on. Small
+          team, many hats — one week a React front end, the next a PHP or Java back end on
+          PostgreSQL. The kind of place where you learn to own a problem end-to-end, because
+          there&apos;s no one else to hand it to.
+        </p>
       </Card>
     </div>
   )
@@ -142,7 +148,10 @@ const SKILL_GROUPS: { label: string; items: string[] }[] = [
 function SkillsAnswer() {
   return (
     <div className="space-y-3">
-      <p>The full toolbox:</p>
+      <p>
+        Five years in, the toolbox looks like this — React and TypeScript are home, NestJS is the
+        default back end, and the AI row is where he spends most of his time lately:
+      </p>
       {SKILL_GROUPS.map((group) => (
         <div key={group.label}>
           <p className="mb-1.5 font-mono text-[11px] tracking-widest text-teal uppercase">
@@ -165,8 +174,10 @@ function ProjectsAnswer() {
       <Card>
         <CardHead title="B.Sc. thesis — React Native e-commerce app" when="2022" />
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          Expo-based marketplace app for second-hand products, with full-screen swipe navigation
-          between listings — designed, built and shipped solo.
+          His engineering thesis, and the first thing he designed, built and shipped completely
+          alone: an Expo-based marketplace for second-hand products where you swipe full-screen
+          between listings instead of scrolling a grid — think dating-app mechanics, applied to
+          used stuff.
         </p>
         <div className="mt-3 flex flex-wrap gap-1.5">
           <Tag>React Native</Tag>
@@ -279,7 +290,10 @@ function VolunteeringAnswer() {
 function ContactAnswer() {
   return (
     <div className="space-y-3">
-      <p>He&apos;s based in Berlin and open to full-stack roles. Fastest way in:</p>
+      <p>
+        He&apos;s based in Berlin, has five years of full-stack experience, and is open to
+        full-stack roles. Fastest way in:
+      </p>
       <div className="flex flex-wrap gap-2">
         <a
           href={LINKS.email}
@@ -418,8 +432,8 @@ export function Chat() {
       node: (
         <p>
           Ciao! 👋 I&apos;m Tommaso&apos;s portfolio. He builds AI assistants for a living, so it
-          only felt right that his CV became one. Ask me anything about him — or just hit a
-          suggestion below.
+          only felt right that his CV became one — five years of full-stack work, condensed into
+          a chat. Ask me anything about him, or just hit a suggestion below.
         </p>
       ),
     },

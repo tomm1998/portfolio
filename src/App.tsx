@@ -62,7 +62,7 @@ function Sidebar() {
           alt="Tommaso Ferrari in front of an orange slatted wall"
           className="aspect-[5/6] w-full object-cover object-top"
         />
-        <p className="mt-3 -mb-8 text-center font-mono text-xs text-ink/60">berlin · 10243</p>
+        <p className="mt-3 -mb-8 text-center font-mono text-xs text-ink/60">berlin · 13347</p>
       </div>
       <div className="text-center lg:text-left">
         <p className="font-mono text-sm text-teal">// full-stack engineer</p>
@@ -70,9 +70,9 @@ function Sidebar() {
           Tommaso Ferrari<span className="text-amber">.</span>
         </h1>
         <p className="mt-4 max-w-sm leading-relaxed text-muted">
-          Ships products end-to-end for enterprise clients like SAP and Microsoft —
-          React/TypeScript front ends, NestJS back ends, and AI assistants powered by
-          Anthropic&apos;s Claude.
+          Five years of shipping products end-to-end for enterprise clients like SAP and
+          Microsoft — React/TypeScript front ends, NestJS back ends, and lately AI assistants
+          powered by Anthropic&apos;s Claude.
         </p>
         <div className="mt-5 flex flex-wrap justify-center gap-2 lg:justify-start">
           <a
