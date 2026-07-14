@@ -37,7 +37,7 @@ function matchTopic(q: string): Topic {
   if (/\b(contact|email|mail|hire|hiring|reach|phone|linkedin|github|cta)\b/.test(s))
     return 'contact'
   if (
-    /\b(person|personality|team|teamwork|teammate|friendly|colleague|colleagues|culture|character|like as|himself)\b/.test(
+    /\b(person|personality|team|teamwork|teammate|friendly|colleague|colleagues|culture|character|like as|himself|standup|stand-up|comedy|comedian|funny|jokes?)\b/.test(
       s,
     )
   )
@@ -145,11 +145,11 @@ function PersonAnswer() {
     <div className="space-y-2.5">
       <p>
         Colleagues would say he&apos;s friendly and easy to work with. He likes working in a
-        team: at XU he&apos;s the one who onboards and mentors the new developers, and before
-        software he spent years in the scouts leading groups of volunteers.
+        team: at XU he&apos;s the one who onboards and mentors the new developers.
       </p>
       <p>
-        He also speaks four languages, which helps — most of his teams have been international.
+        Outside of work he does standup comedy. After a few open mics, a live demo in front of a
+        client doesn&apos;t scare you much.
       </p>
     </div>
   )
