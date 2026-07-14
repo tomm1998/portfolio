@@ -56,15 +56,14 @@ function Doodles() {
 function Sidebar() {
   return (
     <aside className="flex shrink-0 flex-col items-center gap-8 lg:w-[21rem] lg:items-start">
-      <div className="w-52 -rotate-3 rounded-xl bg-cream p-3 pb-11 shadow-2xl transition duration-300 hover:rotate-0 lg:w-60">
+      <div className="w-54 -rotate-3 rounded-full bg-cream p-0.5 shadow-2xl transition duration-300 hover:rotate-0 lg:w-60">
         <div className="overflow-hidden rounded-full">
           <img
             src={portrait}
             alt="Tommaso Ferrari in front of an orange slatted wall"
-            className="aspect-square w-full scale-150 object-cover object-top"
+            className="aspect-square w-full scale-250 object-cover object-top"
           />
         </div>
-        <p className="mt-3 -mb-8 text-center font-mono text-xs text-ink/60">berlin · 13347</p>
       </div>
       <div className="text-center lg:text-left">
         <p className="font-mono text-sm text-teal">// full-stack engineer</p>
@@ -111,7 +110,7 @@ export default function App() {
   return (
     <div className="relative min-h-dvh">
       <Doodles />
-      <main className="mx-auto flex max-w-6xl flex-col items-center gap-10 px-5 py-10 lg:min-h-dvh lg:flex-row lg:items-center lg:gap-14 lg:py-12">
+      <main className="mx-auto flex max-w-6xl flex-col items-center gap-8 px-5 py-10 lg:min-h-dvh lg:flex-row lg:items-center lg:gap-14 lg:py-12">
         <Sidebar />
         <section className="w-full min-w-0 flex-1">
           <Chat />
